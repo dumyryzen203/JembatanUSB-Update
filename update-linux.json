@@ -1,8 +1,8 @@
 {
-  "version": "1.4.1",
-  "file": "jembatanusb_1.4.1_all.deb.gz.b64",
-  "downloadBytes": 33439,
-  "debBytes": 24778,
-  "sha256": "ebe7b85d1040d96e37ecdb6f29163da173ae362a9cc7c4095004220799cb715c",
-  "notes": "Perbaikan Firefox tidak bisa konek sesudah JembatanUSB dimatikan dan beralih ke WiFi: sisa proxy di Firefox kini selalu dibersihkan, dan bila Firefox masih terbuka saat Matikan, pemulihannya disiapkan untuk pembukaan berikutnya."
+  "version": "1.4.2",
+  "file": "jembatanusb_1.4.2_all.deb.gz.b64",
+  "downloadBytes": 34659,
+  "debBytes": 25686,
+  "sha256": "d864cc0f9b0ee0418fdfb442abcd4867a204448c6d42e916bb9cc693cd524a82",
+  "notes": "Menu baru Pulihkan Proxy: kembalikan proxy sistem dan Firefox seperti semula kapan pun, tanpa HP, kabel, atau jaringan voucher. Berguna sesudah beralih ke WiFi lain."
 }

@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "file": "JembatanUSB-1.1.0.apk.gz.b64",
-  "downloadBytes": 47323,
-  "apkBytes": 70298,
-  "sha256": "2fe5ea9ca3f8e49b18ab2b21143565532aa5894e6c5221ed07be13f97bd20b94",
-  "notes": "Ditambah pembaruan dalam aplikasi: tombol Periksa Pembaruan dan cek otomatis 1x/hari. Fungsi proxy USB tidak berubah."
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "file": "JembatanUSB-1.2.0.apk.gz.b64",
+  "downloadBytes": 50180,
+  "apkBytes": 74394,
+  "sha256": "0202d454d9427fc0b5f9f309c48f4d7a2afb11a98608025e8371b253bb322b33",
+  "notes": "Ditambah opsi Lewat VPN/WARP HP: trafik komputer bisa masuk tunnel WARP di HP (matikan WARP di komputer). Bawaan mati, perilaku lama tidak berubah."
 }

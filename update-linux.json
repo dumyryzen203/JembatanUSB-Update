@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "file": "jembatanusb_1.4.0_all.deb.gz.b64",
-  "downloadBytes": 31943,
-  "debBytes": 23674,
-  "sha256": "ea516482d386bd2ac7f6839cc0065076be8f8b4143840630432b3ca67dd25021",
-  "notes": "Statistik Download/Upload sesi + kecepatan realtime di jendela aplikasi, dan perbaikan dialog error kosong (An error has occurred.) dari versi 1.3.0. Pasang manual sekali bila dialog error itu muncul."
+  "version": "1.4.1",
+  "file": "jembatanusb_1.4.1_all.deb.gz.b64",
+  "downloadBytes": 33439,
+  "debBytes": 24778,
+  "sha256": "ebe7b85d1040d96e37ecdb6f29163da173ae362a9cc7c4095004220799cb715c",
+  "notes": "Perbaikan Firefox tidak bisa konek sesudah JembatanUSB dimatikan dan beralih ke WiFi: sisa proxy di Firefox kini selalu dibersihkan, dan bila Firefox masih terbuka saat Matikan, pemulihannya disiapkan untuk pembukaan berikutnya."
 }

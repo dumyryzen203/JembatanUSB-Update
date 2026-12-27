@@ -1,8 +1,8 @@
 {
-  "version": "1.3.0",
-  "file": "jembatanusb_1.3.0_all.deb.gz.b64",
-  "downloadBytes": 25573,
-  "debBytes": 18950,
-  "sha256": "23ad2a158b084b2228ab9526f25e8ad6bbd2c25f31cc7fd97d9a6bb03236c39e",
-  "notes": "Tampilan baru jendela aplikasi profesional (kartu status, tombol besar) dan perbaikan Periksa Pembaruan yang sebelumnya membuat aplikasi keluar. Pasang manual sekali bila Periksa Pembaruan versi lama rusak."
+  "version": "1.4.0",
+  "file": "jembatanusb_1.4.0_all.deb.gz.b64",
+  "downloadBytes": 31943,
+  "debBytes": 23674,
+  "sha256": "ea516482d386bd2ac7f6839cc0065076be8f8b4143840630432b3ca67dd25021",
+  "notes": "Statistik Download/Upload sesi + kecepatan realtime di jendela aplikasi, dan perbaikan dialog error kosong (An error has occurred.) dari versi 1.3.0. Pasang manual sekali bila dialog error itu muncul."
 }

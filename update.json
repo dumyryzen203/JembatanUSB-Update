@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "file": "JembatanUSB-1.2.0.apk.gz.b64",
-  "downloadBytes": 50180,
-  "apkBytes": 74394,
-  "sha256": "0202d454d9427fc0b5f9f309c48f4d7a2afb11a98608025e8371b253bb322b33",
-  "notes": "Ditambah opsi Lewat VPN/WARP HP: trafik komputer bisa masuk tunnel WARP di HP (matikan WARP di komputer). Bawaan mati, perilaku lama tidak berubah."
+  "versionCode": 4,
+  "versionName": "1.2.1",
+  "file": "JembatanUSB-1.2.1.apk.gz.b64",
+  "downloadBytes": 52028,
+  "apkBytes": 78490,
+  "sha256": "17d129cce49afe00c8edb2fb6ec264d4e301f9f7cf81ec2d71cd39b5cf1c34c6",
+  "notes": "Perbaikan mode Lewat VPN/WARP HP: trafik komputer kini masuk tunnel WARP HP dengan benar. Ditambah tampilan Kesalahan terakhir di layar utama."
 }

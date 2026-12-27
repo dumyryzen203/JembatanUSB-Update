@@ -1,0 +1,8 @@
+{
+  "version": "1.2.0",
+  "file": "jembatanusb_1.2.0_all.deb.gz.b64",
+  "downloadBytes": 14610,
+  "debBytes": 10846,
+  "sha256": "208e3a410dc2a8a4e90d409c9f2ce0d894cdb0c633c32743cb7a3887cd6edb6d",
+  "notes": "Ditambah pembaruan dari dalam aplikasi pendamping Mint: menu Periksa Pembaruan. Fungsi proxy dan perbaikan Firefox tidak berubah."
+}
